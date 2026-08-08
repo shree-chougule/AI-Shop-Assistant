@@ -1,0 +1,7 @@
+/.env
+/.gradio
+/agent.py
+/app.py
+/Demo
+/scraper.py
+/__pycache__
