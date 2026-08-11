@@ -29,7 +29,7 @@ Get a key at https://platform.openai.com/api-keys (add a little billing credit).
 | `app.py` | Block 12 — the agent with a Gradio chat UI + public link | `python app.py` |
 
 ## Notes
-- All files use the cheap `gpt-4o-mini` model.
+- All files use the cheap `groq` model.
 - `summarizer_langchain.py` imports `fetch_website_contents` from `scraper.py`,
   so keep them in the same folder.
 - `app.py` imports `agent` from `agent.py` — same folder.
