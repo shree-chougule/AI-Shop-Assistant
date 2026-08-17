@@ -35,5 +35,3 @@ Get a key at https://platform.openai.com/api-keys (add a little billing credit).
 - `app.py` imports `agent` from `agent.py` — same folder.
 - Never commit `.env`. A `.gitignore` is included that already ignores it.
 
-## Stop a running app
-Press `Ctrl + C` in the terminal.
